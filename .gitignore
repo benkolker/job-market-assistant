@@ -1,0 +1,25 @@
+# Personal data and local state (never commit)
+candidate_profile.json
+answer_library.json
+answers_approved.json
+resume_manifest.json
+pace.json
+blocklist.txt
+applied_log.csv
+application_runs.csv
+outreach_log.csv
+followup_queue.csv
+BOT_STATE.json
+*.csv
+*.pdf
+*.docx
+*.xlsx
+resumes/
+recommendations/
+outreach_drafts/
+research/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+guard_state.json

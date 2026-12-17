@@ -1,0 +1,15 @@
+{
+  "first_name": "Alex",
+  "last_name": "Rivera",
+  "full_name": "Alex Rivera",
+  "email": "candidate@example.com",
+  "phone": "555-010-0199",
+  "city": "New York, NY",
+  "country": "United States",
+  "linkedin": "https://linkedin.com/in/alex-rivera",
+  "github": "https://github.com/example",
+  "authorized_us": "Yes",
+  "require_sponsorship": "No",
+  "salary_floor": 50000,
+  "default_salary": 85000
+}

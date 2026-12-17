@@ -1,0 +1,2 @@
+# One employer regex per line: company_pattern|role_pattern
+example-blocked-corp|.*

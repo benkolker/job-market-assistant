@@ -1,0 +1,6 @@
+{
+  "page_load_seconds": 3,
+  "after_upload_seconds": 2,
+  "after_fill_seconds": 2,
+  "max_parallel_workers": 3
+}

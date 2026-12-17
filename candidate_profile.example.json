@@ -1,0 +1,61 @@
+{
+  "name": {
+    "value": "Alex Rivera",
+    "usable": true
+  },
+  "email": {
+    "value": "candidate@example.com",
+    "usable": true
+  },
+  "phone": {
+    "value": "555-010-0199",
+    "usable": true
+  },
+  "location": {
+    "value": "New York, NY",
+    "usable": true
+  },
+  "work_authorization": {
+    "value": "Authorized to work in the United States",
+    "usable": true
+  },
+  "sponsorship_required": {
+    "value": false,
+    "usable": true
+  },
+  "job_42": {
+    "value": {
+      "start": "2025-10"
+    },
+    "usable": true
+  },
+  "verified_experience_start": {
+    "value": "2025-10",
+    "usable": true
+  },
+  "degree_conferred": {
+    "value": false,
+    "usable": true
+  },
+  "education": [
+    {
+      "school": "State University Online",
+      "program": "BS Business Administration",
+      "status": "In Progress",
+      "expected": "2027-12"
+    },
+    {
+      "school": "Metro State College",
+      "program": "Applied Mathematics & Statistics",
+      "status": "Completed 67 credits",
+      "gpa": "3.40"
+    }
+  ],
+  "skills": [
+    "SQL Server",
+    "Python",
+    "Power BI",
+    "Excel VBA",
+    "SQLite"
+  ]
+}
